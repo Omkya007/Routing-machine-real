@@ -1,0 +1,22 @@
+
+<div class="card">
+    <div class="card-header">
+        
+            Product Details
+        
+    </div>
+    <div class="card-body">
+        <p>
+            The product is <strong>{{prodInfo.pname}}</strong> and product status is <strong>{{prodInfo.pstatus}}</strong>
+        </p>
+        <div class="d-flex justify-content-between">
+            <button 
+            [queryParamsHandling]="'preserve'"
+            routerLink="edit"
+            mat-raised-button color="primary">Edit</button>
+            <button
+            (click)="onRemove()"
+            mat-raised-button color="danger">Remove</button>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,35 @@
+
+    <h4>
+        {{isEdit?'Update User':'Add User'}}
+    </h4>
+        
+  
+
+<div class="card">
+    <div class="card-body">
+        <form [formGroup]="userForm" (ngSubmit)="onAdd()">
+            <div class="form-group">
+                <label for="username">UserName</label>
+                <input id="username" type="text" formControlName="username" class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="userrole">Userrole</label>
+                <select formControlName="userrole" id="userrole" class="form-control">
+                    <option value="candidate">Candidate</option>
+                    <option value="admin">Admin</option>
+                    <option value="super_admin">Super Admin</option>
+                </select>
+            </div>
+            <div class="d-flex justify-content-between">
+                <button 
+                *ngIf="!isEdit"
+                type="submit" mat-raised-button color="primary">Add</button>
+                <button 
+                
+                *ngIf="isEdit"
+                (click)="onUpdate()"
+                type="button" mat-raised-button color="accent">Update</button>
+            </div>
+        </form>
+    </div>
+</div>
