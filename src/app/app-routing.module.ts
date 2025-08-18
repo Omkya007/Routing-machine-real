@@ -9,11 +9,13 @@ import { UserFormComponent } from './shared/components/user-dash/user-form/user-
 import { UserDetailsComponent } from './shared/components/user-dash/user-details/user-details.component';
 import { ProdFormComponent } from './shared/components/product-dash/prod-form/prod-form.component';
 import { ProdDetailsComponent } from './shared/components/product-dash/prod-details/prod-details.component';
+import { FairDetailsComponent } from './shared/components/fairs/fair-details/fair-details.component';
+import { AuthComponent } from './shared/components/auth/auth.component';
 
 const routes: Routes = [
   {
     path:'',
-    component:HomeComponent,
+    component:AuthComponent,
 
   },
   {
@@ -54,7 +56,14 @@ const routes: Routes = [
     ]
   },{
     path:'fairs',
-    component:FairsComponent
+    component:FairsComponent,
+    children:[
+      
+       {
+        path:':fairId',
+        component:FairDetailsComponent
+      }
+    ]
   },{
     path:'**',
     component:PageNotFoundComponent

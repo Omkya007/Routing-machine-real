@@ -1,1 +1,15 @@
-<p>fairs works!</p>
+<h4 class="head">
+    Fair
+</h4>
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-4">
+            <app-fair-card
+            [fairObj]="fair"
+            *ngFor="let fair of fairArray"></app-fair-card>
+        </div>
+        <div class="col-md-8">
+            <router-outlet></router-outlet>
+        </div>
+    </div>
+</div>

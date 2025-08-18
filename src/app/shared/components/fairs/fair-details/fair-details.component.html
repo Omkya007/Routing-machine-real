@@ -1,0 +1,24 @@
+<div class="fair">
+
+    <div class="banner">
+        <img [src]="fairObj.bannerUrl" [alt]="fairObj.fairName">
+        <figcaption>
+            <h3 class="m-0 text-dark font-weight-bold">
+                {{fairObj.fairName}}
+            </h3>
+            <p>
+                Event Type:{{fairObj.type}}
+            </p>
+            <p>
+                Registration Deadline:{{((fairObj.startDate*1000)-864000)|date}}
+            </p>
+        </figcaption>
+
+
+      
+    </div>
+    <p [innerHTML]="fairObj.candidateDescription">
+
+    </p>
+    <p [innerHTML]="fairObj.schoolDescription"></p>
+</div>

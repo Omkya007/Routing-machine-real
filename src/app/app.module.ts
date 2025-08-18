@@ -17,6 +17,9 @@ import { ProdDetailsComponent } from './shared/components/product-dash/prod-deta
 import { ProdFormComponent } from './shared/components/product-dash/prod-form/prod-form.component';
 import { MaterialModule } from './shared/material/material/material.module';
 import { ReactiveFormsModule } from '@angular/forms';
+import { FairCardComponent } from './shared/components/fairs/fair-card/fair-card.component';
+import { FairDetailsComponent } from './shared/components/fairs/fair-details/fair-details.component';
+import { AuthComponent } from './shared/components/auth/auth.component';
 
 
 @NgModule({
@@ -33,6 +36,9 @@ import { ReactiveFormsModule } from '@angular/forms';
     UserFormComponent,
     ProdDetailsComponent,
     ProdFormComponent,
+    FairCardComponent,
+    FairDetailsComponent,
+    AuthComponent,
    
   ],
   imports: [

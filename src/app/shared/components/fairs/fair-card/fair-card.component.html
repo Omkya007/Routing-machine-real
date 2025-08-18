@@ -1,0 +1,19 @@
+
+<div 
+[routerLink]="fairObj.fairId"
+class="card mt-2 fairCard">
+    <div class="card-body " >
+        <h4 >
+            {{fairObj.fairName}}
+        </h4>
+        <div class="eventAndType">
+            <p>
+                Event Type:{{fairObj.type}}
+            </p>
+
+            <p>
+                Date:{{(fairObj.startDate*1000) |date}}
+            </p>
+        </div>
+    </div>
+</div>
